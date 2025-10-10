@@ -1,0 +1,187 @@
+/* Catppuccin Mocha Theme (Default) */
+:root {
+    --bg-crust: #11111b;
+    --bg-base: #1e1e2e;
+    --bg-surface: #313244;
+    --bg-overlay: #45475a;
+
+    --text-base: #cdd6f4;
+    --text-subtle: #a6adc8;
+    --text-placeholder: #6c7086;
+
+    --border-color: #45475a;
+    --highlight-low: rgba(205, 214, 244, 0.05);
+    --highlight-med: rgba(205, 214, 244, 0.1);
+
+    --brand-accent: #89b4fa;
+    --tag-green: #a6e3a1;
+    --tag-red: #f38ba8;
+    --tag-yellow: #f9e2af;
+    --tag-mauve: #cba6f7;
+    --tag-blue: #89b4fa;
+
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Gruvbox Dark Theme */
+.theme-gruvbox {
+    --bg-crust: #1d2021;
+    --bg-base: #282828;
+    --bg-surface: #3c3836;
+    --bg-overlay: #504945;
+
+    --text-base: #ebdbb2;
+    --text-subtle: #a89984;
+    --text-placeholder: #7c6f64;
+
+    --border-color: #504945;
+    --highlight-low: rgba(235, 219, 178, 0.05);
+    --highlight-med: rgba(235, 219, 178, 0.1);
+
+    --brand-accent: #83a598;
+    --tag-green: #b8bb26;
+    --tag-red: #fb4934;
+    --tag-yellow: #fabd2f;
+    --tag-mauve: #d3869b;
+    --tag-blue: #83a598;
+}
+
+/* Base Styling */
+body {
+    background-color: var(--bg-crust);
+    color: var(--text-base);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--bg-surface);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--bg-overlay);
+}
+
+/* Header Styles */
+.header-bg {
+    background-color: var(--bg-base);
+    border-color: var(--border-color);
+}
+
+.brand-accent {
+    color: var(--brand-accent);
+}
+
+.badge-bg {
+    background-color: var(--bg-surface);
+    color: var(--text-subtle);
+}
+
+.text-subtle {
+    color: var(--text-subtle);
+}
+
+.theme-switcher-bg {
+    background-color: var(--bg-surface);
+}
+
+/* Board Styles */
+.board-bg {
+    background-color: var(--bg-crust);
+}
+
+.column-count-bg {
+    background-color: var(--bg-surface);
+    color: var(--text-subtle);
+}
+
+.task-list-bg {
+    background-color: var(--bg-base);
+    border-color: var(--border-color);
+}
+
+/* Task Card Styles */
+.task-card {
+    background-color: var(--bg-surface);
+    border-color: var(--border-color);
+}
+
+.task-card:hover {
+    box-shadow: 0 4px 6px -1px var(--highlight-low);
+    border-color: var(--bg-overlay);
+}
+
+/* Tag Colors */
+.tag-green {
+    color: var(--tag-green);
+}
+
+.tag-red {
+    color: var(--tag-red);
+}
+
+.tag-yellow {
+    color: var(--tag-yellow);
+}
+
+.tag-mauve {
+    color: var(--tag-mauve);
+}
+
+.tag-blue {
+    color: var(--tag-blue);
+}
+
+/* Add Task Button */
+.add-task-btn {
+    color: var(--text-subtle);
+}
+
+.add-task-btn:hover {
+    background-color: var(--highlight-med);
+    color: var(--text-base);
+}
+
+/* Theme Buttons */
+.theme-btn.active {
+    background-color: var(--brand-accent);
+}
+
+.theme-btn:not(.active) {
+    background-color: transparent;
+}
+
+.theme-btn:not(.active):hover {
+    background-color: var(--bg-overlay);
+}
+
+/* Drag & Drop States (for future implementation) */
+.dragging {
+    opacity: 0.4;
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+}
+
+.drag-over {
+    background-color: var(--highlight-low);
+    border-color: var(--brand-accent);
+}
+
+/* Transitions */
+.task-card,
+.task-list {
+    transition: all 0.2s ease-in-out;
+}
